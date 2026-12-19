@@ -70,8 +70,8 @@ plt.show()
 ```
 /*
 Program to implement the linear regression using gradient descent.
-Developed by: LOKESH K
-RegisterNumber:  212225240080
+Developed by: DEEPAKK C R
+RegisterNumber:  212224040059
 */
 ```
 
